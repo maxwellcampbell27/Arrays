@@ -1,7 +1,7 @@
 public class Arrays {
 
     public int[] nums;
-
+    public Star[] stars;
 
     public static void main(String[] args) {
         new Arrays();
@@ -10,11 +10,17 @@ public class Arrays {
     //constructor
     public Arrays(){
 
-
-
         nums = new int[10];
+        stars = new Star[7];
 
         nums[0] = 35;
+        stars[0] = new Star();
+        Star s1 = new Star();
+        s1.printInfo();
+        stars[0].printInfo();
+
+        //todo: change s1's color and points to be different
+        //todo: call print info again
 
         for (int y = 0; y < nums.length; y++){
             nums[y] = (int)(Math.random()*100)+1;
@@ -42,11 +48,12 @@ public class Arrays {
 
             System.out.println(nums[0]);
 
-            
+
         }
 
         public void maxNum() {
             for (int x = 0; x < nums.length; x++) {
+                nums[x] = (int) (Math.random() * 100) + 1;
                 System.out.println("The average number is: ");
             }
         }
@@ -59,6 +66,7 @@ public class Arrays {
         }
 
         public void minNum () {
+
             for (int x = 0; x < nums.length; x++) {
                 System.out.println("The smallest Number is:");
 
